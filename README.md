@@ -1,2 +1,2 @@
-# ENGLISH.GITHUB.IO
+# english.github.io
 Learning English journey
